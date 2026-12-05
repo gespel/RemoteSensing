@@ -1,0 +1,41 @@
+RasterValue,Reference,Classification,PixelSum,Area [metre^2]
+1,0,1,1564973,1408475700
+2,0,2,41542731,37388457900
+3,0,3,14059262,12653335800
+4,0,4,8376225,7538602500
+
+ERROR MATRIX [pixel count]
+,> Reference
+V_Classified,0.0,1.0,2.0,3.0,4.0,Total
+0,1564973,0,0,0,0,1564973
+1,41542731,0,0,0,0,41542731
+2,14059262,0,0,0,0,14059262
+3,8376225,0,0,0,0,8376225
+4,0,0,0,0,0,0
+Total,65543191,0,0,0,0,65543191
+
+AREA BASED ERROR MATRIX
+,> Reference
+V_Classified,0.0,1.0,2.0,3.0,4.0,Area,Wi
+0,0,0,0,0,0,0,0
+1,0,0,0,0,0,0,0
+2,0,0,0,0,0,0,0
+3,0,0,0,0,0,0,0
+4,nan,nan,nan,nan,nan,0,0
+Total,nan,nan,nan,nan,nan,0,0
+Estimated area,nan,nan,nan,nan,nan,0
+SE,0,0,0,0,0
+SE area,0,0,0,0,0
+95% CI area,0,0,0,0,0
+PA [%],nan,nan,nan,nan,nan
+UA [%],nan,nan,nan,nan,nan
+Kappa hat,nan,nan,nan,nan,nan
+
+Overall accuracy [%] = nan
+Kappa hat classification = nan
+
+Area unit = metre^2
+SE = standard error
+CI = confidence interval
+PA = producer's accuracy
+UA = user's accuracy
